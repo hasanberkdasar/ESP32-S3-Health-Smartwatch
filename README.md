@@ -80,13 +80,7 @@ The schematic is organized into **6 cleanly framed functional blocks** on a sing
 
 ---
 
-## PCB Layout, Placement Map & 4-Layer RF Verification
-
-### 1:1 Millimeter EMC/EMI Placement Plan (Top & Bottom)
-
-<p align="center">
-  <img src="docs/images/pcb_placement_map.png" alt="ESP32-S3 Smartwatch — 1:1 mm Top & Bottom EMC/EMI Placement Map" width="96%" />
-</p>
+## PCB Layout & 4-Layer RF Verification
 
 ### Altium 2D Placement & Negative Internal Plane RF Cutouts (`L2 GND` & `L3 3V3`)
 
@@ -149,7 +143,7 @@ ESP32-S3-Health-Smartwatch/
 │       ├── Passives.PcbLib              # IPC-7351B 0402/0603 footprints + 3D models
 │       └── libs/                        # Portable .IntLib & .STEP libraries (18 parts)
 ├── docs/
-│   └── images/                          # Schematic blocks, 2D/3D renders, RF cutouts & placement map
+│   └── images/                          # Schematic blocks, 2D/3D renders & RF cutouts
 ├── .gitignore
 ├── LICENSE                              # MIT License
 └── README.md

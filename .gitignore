@@ -1,0 +1,17 @@
+# Altium Designer temporary / history / log files
+History/
+Project Logs for */
+__Previews/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.log
+*.htm
+*.html
+~$*
+*.bak
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
